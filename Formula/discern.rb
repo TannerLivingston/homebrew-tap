@@ -1,12 +1,12 @@
-# Discern's Homebrew formula for v0.3.0, made by packaging/homebrew/render-formula.sh in
+# Discern's Homebrew formula for v0.3.1, made by packaging/homebrew/render-formula.sh in
 # https://github.com/TannerLivingston/discern
 # Each release replaces this file: change that script instead.
 class Discern < Formula
   desc "Rips discs with MakeMKV, then names and files every title"
   homepage "https://github.com/TannerLivingston/discern"
   # The Linux build: on a Mac, on_macos below gives the Mac build instead.
-  url "https://github.com/TannerLivingston/discern/releases/download/v0.3.0/discern-linux-x64.tar.gz"
-  sha256 "51d34244bfa13db6f23b6cf7dc2c8d36faebe8fff9548f6cbd21949241882c26"
+  url "https://github.com/TannerLivingston/discern/releases/download/v0.3.1/discern-linux-x64.tar.gz"
+  sha256 "0fcfd51e3c890643b8444f2b2897539fd7670147b123eea417804a249d4a1859"
   license "GPL-3.0-only"
 
   livecheck do
@@ -16,12 +16,12 @@ class Discern < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/TannerLivingston/discern/releases/download/v0.3.0/discern-macos-apple-silicon.tar.gz"
-      sha256 "7dead023aed21478974073d2bdd03d4d8691cfd3279cfe4eaa6d0f1b262a9990"
+      url "https://github.com/TannerLivingston/discern/releases/download/v0.3.1/discern-macos-apple-silicon.tar.gz"
+      sha256 "79415016910e6ff70f0659b938eab4e287ca43f674e90ee77b7d3c53a7683304"
     end
     on_intel do
-      url "https://github.com/TannerLivingston/discern/releases/download/v0.3.0/discern-macos-intel.tar.gz"
-      sha256 "37554d1f4acda7826da4ea7bab1d68e25746d2813c4caa2d3b4f55f47d613a4a"
+      url "https://github.com/TannerLivingston/discern/releases/download/v0.3.1/discern-macos-intel.tar.gz"
+      sha256 "4b1cdd41008abfc657fd87ee33a478eea12dab44f91ad9b1834eeb0c17ef6179"
     end
   end
 
